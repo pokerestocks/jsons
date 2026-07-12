@@ -1,0 +1,75 @@
+{
+  "monitored_channel_id": 1330981987111932005,
+  "target_channel_id": 1348482654475124796,
+  "keywords": ["journey", "together", "sleeved", "scheels"],
+   "content": "🚨 RESTOCK - Journey Together Sleeved Booster Pack <@&1423177266577276958>",
+  "tts": false,
+  "embeds": [
+    {
+      "id": 347893118,
+      "title": "Pokemon TCG Scarlet & Violet Journey Together Sleeved Booster Pack",
+      "url": "https://mavely.app.link/e/N36KVp857Wb",
+      "color": 16711680,
+      "footer": {
+        "text": "Restocks Bot v2.0 | Pokemon Restocks Monitor #ad ",
+        "icon_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+      },
+      "author": {
+        "name": "Item Restocked",
+        "icon_url": "https://play-lh.googleusercontent.com/P1fEf7qyo1Hc93WQHP422KvNC_t29M3-fu_WPLPWA7bI8uZzgLnQ9NCHU07kRGN88kCe"
+      },
+      "thumbnail": {
+        "url": "https://images-ext-1.discordapp.net/external/56X6IdEQRXV85DFGfYD9-PMM1_-dHcskwQKA4ctSOtQ/https/scheels.scene7.com/is/image/Scheels/19621410826?format=webp"
+      },
+      "fields": [
+        {
+          "id": 28490098,
+          "name": "Direct Link:",
+          "value": "https://buff.ly/iaYwSF4",
+          "inline": true
+        },
+        {
+          "id": 382534973,
+          "name": "Price",
+          "value": "$4.49",
+          "inline": true
+        },
+        {
+          "id": 482671872,
+          "name": "Retailer",
+          "value": "Scheels",
+          "inline": true
+        },
+        {
+          "id": 34627835,
+          "name": "Status",
+          "value": "In-Stock",
+          "inline": true
+        },
+        {
+          "id": 68443194,
+          "name": "SKU",
+          "value": "19621410826",
+          "inline": true
+        },
+        {
+          "id": 426094043,
+          "name": "Order Limit",
+          "value": "N/A",
+          "inline": true
+        },
+        {
+          "id": 16508234,
+          "name": "Links",
+          "value": "[Cart](https://mavely.app.link/e/EuNxW4g67Wb) | [Login](https://mavely.app.link/e/cVsYcGj67Wb) | [eBay](https://ebay.us/Y1ukfo) | [Price History](https://ebay.us/Y1ukfo) | [Amazon](https://amzn.to/3KPscWk) | [TCGPlayer Data](https://partner.tcgplayer.com/JKPz6q)",
+          "inline": false
+        }
+      ]
+    }
+  ],
+  "components": [],
+  "actions": {},
+  "flags": 0,
+  "username": "Pokemon Restocks Monitor",
+  "avatar_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+}

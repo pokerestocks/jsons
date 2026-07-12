@@ -1,0 +1,75 @@
+{
+  "monitored_channel_id": 1330981987111932005,
+  "target_channel_id": 1330767200117719092,
+  "keywords": ["30th", "celebration", "knockout", "collection", "gamestop"],
+   "content": "🚨 RESTOCK - 30th Celebration Knockout Collection <@&1332584492598034452>",
+  "tts": false,
+  "embeds": [
+    {
+      "id": 347893118,
+      "title": "Pokemon Trading Card Game: 30th Celebration Knock Out Collection",
+      "url": "https://buff.ly/hePkH5W ",
+      "color": 16711680,
+      "footer": {
+        "text": "Restocks Bot v2.0 | Pokemon Restocks Monitor #ad ",
+        "icon_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+      },
+      "author": {
+        "name": "Item Restocked",
+        "icon_url": "https://www.marketbeat.com/logos/gamestop-corp-logo.png?v=20240426141905"
+      },
+      "thumbnail": {
+        "url": "https://media.gamestop.com/i/gamestop/20036325?w=1256&h=664&fmt=auto"
+      },
+      "fields": [
+        {
+          "id": 28490098,
+          "name": "Direct Link:",
+          "value": "https://buff.ly/hePkH5W",
+          "inline": true
+        },
+        {
+          "id": 382534973,
+          "name": "Price",
+          "value": "N/A",
+          "inline": true
+        },
+        {
+          "id": 482671872,
+          "name": "Retailer",
+          "value": "GameStop",
+          "inline": true
+        },
+        {
+          "id": 34627835,
+          "name": "Status",
+          "value": "New Listing",
+          "inline": true
+        },
+        {
+          "id": 426094043,
+          "name": "Order Limit",
+          "value": "2",
+          "inline": true
+        },
+        {
+          "id": 68443194,
+          "name": "Category",
+          "value": "[Click Me](https://mavely.app.link/e/T0Ug5udSPEb)",
+          "inline": true
+        },
+        {
+          "id": 16508234,
+          "name": "Links",
+          "value": "[Cart](https://mavely.app.link/e/YBHE9RkQ7Wb) | [Login](https://mavely.app.link/e/ZYWGS1PGQEb) | [eBay](https://ebay.us/Y1ukfo) | [Price History](https://ebay.us/Y1ukfo) | [Amazon](https://amzn.to/3WhuvnE) | [TCGPlayer](https://partner.tcgplayer.com/o4dOob)",
+          "inline": false
+        }
+      ]
+    }
+  ],
+  "components": [],
+  "actions": {},
+  "flags": 0,
+  "username": "Pokemon Restocks Monitor",
+  "avatar_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+}

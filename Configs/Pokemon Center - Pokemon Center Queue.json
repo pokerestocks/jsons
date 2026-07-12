@@ -1,0 +1,57 @@
+{
+  "monitored_channel_id": 1330981987111932005,
+  "target_channel_id": 1330771703416225802,
+"keywords": ["pokemon", "center", "queue", "up"],
+     "content": "🚨 Pokemon Center Queue Detected <@&1332584630322462730>",
+  "tts": false,
+  "embeds": [
+    {
+      "id": 347893118,
+      "title": "Pokemon Center Queue",
+      "url": "https://pokemoncenter.com/",
+      "color": 16711680,
+      "footer": {
+        "text": "Restocks Bot v2.0 | Pokemon Restocks Monitor #ad ",
+        "icon_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+      },
+      "author": {
+        "name": "Pokemon Center",
+        "icon_url": "https://www.clipartmax.com/png/middle/30-301097_logo-pkmn-center-by-honokawa-pokemon-center.png"
+      },
+      "thumbnail": {
+        "url": "https://www.pokebeach.com/news/2025/02/Pokemon-Center-Queue-Pikachu.jpg"
+      },
+      "fields": [
+        {
+          "id": 28490098,
+          "name": "New Releases",
+          "value": "[Direct Link](https://www.pokemoncenter.com/category/new-releases)",
+          "inline": true
+        },
+        {
+          "id": 382534973,
+          "name": "Price",
+          "value": "N/A",
+          "inline": true
+        },
+        {
+          "id": 482671872,
+          "name": "Message",
+          "value": "Queue is up!",
+          "inline": true
+        },
+        {
+          "id": 16508234,
+          "name": "Links",
+          "value": "[eBay](https://ebay.us/Y1ukfo) | [Price History](https://ebay.us/Y1ukfo) | [Amazon](https://amzn.to/3WhuvnE) | [TCGPlayer Data](https://partner.tcgplayer.com/o4dOob)",
+          "inline": false
+        }
+      ]
+    }
+  ],
+  "components": [],
+  "actions": {},
+  "flags": 0,
+  "username": "Pokemon Restocks Monitor",
+  "avatar_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+}

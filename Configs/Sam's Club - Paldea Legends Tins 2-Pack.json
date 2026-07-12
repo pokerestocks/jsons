@@ -1,0 +1,68 @@
+{
+  "monitored_channel_id": 1330981987111932005,
+  "target_channel_id": 1330774729472348191,
+  "keywords": ["paldea", "legends", "sam"],
+    "content": "🚨 RESTOCK - Paldea Legends Tins 2-Pack <@&1332585041405935636>",
+  "tts": false,
+  "embeds": [
+    {
+      "id": 347893118,
+      "title": "Paldea Legends Tins 2-Pack",
+      "url": "https://buff.ly/xaysjJA",
+      "color": 16711680,
+      "footer": {
+        "text": "Pokemon Restocks Monitor • Sam's Club",
+        "icon_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+      },
+      "author": {
+        "name": "Item Restocked"
+      },
+      "thumbnail": {
+        "url": "https://message.style/cdn/images/b7cd746456617065235a7171dd911c8da4cc8d13ae2133aa736a2b125fc53cdb.jfif"
+      },
+      "fields": [
+        {
+          "id": 28490098,
+          "name": "Direct Link:",
+          "value": "https://buff.ly/xaysjJA",
+          "inline": true
+        },
+        {
+          "id": 382534973,
+          "name": "Price",
+          "value": "$44.98",
+          "inline": true
+        },
+        {
+          "id": 482671872,
+          "name": "Retailer",
+          "value": "Sam's Club",
+          "inline": true
+        },
+        {
+          "id": 369552351,
+          "name": "SKU",
+          "value": "990425674",
+          "inline": true
+        },
+        {
+          "id": 34627835,
+          "name": "Status",
+          "value": "In Stock",
+          "inline": true
+        },
+        {
+          "id": 426094043,
+          "name": "Order Limit",
+          "value": "2",
+          "inline": true
+        }
+      ]
+    }
+  ],
+  "components": [],
+  "actions": {},
+  "flags": 0,
+  "avatar_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif",
+  "username": "Pokemon Restocks Monitor"
+}

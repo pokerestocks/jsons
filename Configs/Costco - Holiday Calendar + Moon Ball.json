@@ -1,0 +1,75 @@
+{
+  "monitored_channel_id": 1330981987111932005,
+  "target_channel_id": 1330774625856127078,
+  "keywords": ["holiday", "ball", "costco"],
+    "content": "🚨 RESTOCK - Pokemon Holiday Calendar + Moon Ball <@&1332584861629677620>",
+  "tts": false,
+  "embeds": [
+    {
+      "id": 347893118,
+      "title": "Pokemon Holiday Calendar + Moon Ball",
+      "url": "https://buff.ly/4XA7Ngy",
+      "color": 16711680,
+      "footer": {
+        "text": "Restocks Bot v2.0 | Pokemon Restocks Monitor #ad ",
+        "icon_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+      },
+      "author": {
+        "name": "Item Restocked",
+        "icon_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqrcKiquEgb_apHKgw4ZHeEbzXJ6Do2i1oPQ&s"
+      },
+      "thumbnail": {
+        "url": "https://images-ext-1.discordapp.net/external/smNqduxbTQALIqM2Okn9ysjucKgzIRYmi_uULnPkmnY/%3Fauto%3Dwebp%26format%3Djpg%26width%3D700%26height%3D700%26fit%3Dbounds%26canvas%3D700%2C700/https/bfasset.costco-static.com/U447IH35/as/9n6gcfksvgxsnm5f5z86r3wp/4000393366-847__1?format=webp"
+      },
+      "fields": [
+        {
+          "id": 28490098,
+          "name": "Direct Link:",
+          "value": "https://buff.ly/4XA7Ngy",
+          "inline": true
+        },
+        {
+          "id": 382534973,
+          "name": "Price",
+          "value": "$89.99",
+          "inline": true
+        },
+        {
+          "id": 482671872,
+          "name": "Retailer",
+          "value": "Costco",
+          "inline": true
+        },
+        {
+          "id": 34627835,
+          "name": "Status",
+          "value": "In-Stock",
+          "inline": true
+        },
+        {
+          "id": 426094043,
+          "name": "Order Limit",
+          "value": "N/A",
+          "inline": true
+        },
+        {
+          "id": 68443194,
+          "name": "SKU",
+          "value": "1930404",
+          "inline": true
+        },
+        {
+          "id": 16508234,
+          "name": "Links",
+          "value": "[Cart](https://www.costco.com/CheckoutCartDisplayView) | [Login](https://signin.costco.com/) | [eBay](https://ebay.us/Y1ukfo) | [Price History](https://ebay.us/Y1ukfo) | [Amazon](https://amzn.to/3WhuvnE) | [TCGPlayer Data](https://partner.tcgplayer.com/o4dOob)",
+          "inline": false
+        }
+      ]
+    }
+  ],
+  "components": [],
+  "actions": {},
+  "flags": 0,
+  "username": "Pokemon Restocks Monitor",
+  "avatar_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+}

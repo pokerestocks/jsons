@@ -1,0 +1,75 @@
+{
+  "monitored_channel_id": 1330981987111932005,
+  "target_channel_id": 1330766885100453888,
+  "keywords": ["bolt", "elite", "walmart"],
+    "content": "🚨 RESTOCK - Black Bolt Elite Trainer Box <@&1332584537259245588>",
+  "tts": false,
+  "embeds": [
+    {
+      "id": 347893118,
+      "title": "Pokemon Trading Card Games Scarlet & Violet 10.5 Black Bolt Elite Trainer Box",
+      "url": "https://mavely.app.link/e/DrslzbpAeXb",
+      "color": 16711680,
+      "footer": {
+        "text": "Restocks Bot v2.0 | Pokemon Restocks Monitor #ad ",
+        "icon_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+      },
+      "author": {
+        "name": "Item Restocked",
+        "icon_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpVaZv8Wa2-bAT-NnjI8aOQtIKlP_S1ChEOQ&s"
+      },
+      "thumbnail": {
+        "url": "https://i5.walmartimages.com/seo/Pokemon-TCG-Scarlet-Violet-10-5-Black-Bolt-Elite-Trainer-Box-9-Packs-Promo-Card_c5816e53-5bf4-49b7-9e84-2a87605e4207.61248f10ff550f2e303bcde785a11957.jpeg?odnHeight=573&odnWidth=573&odnBg=FFFFFF"
+      },
+      "fields": [
+        {
+          "id": 28490098,
+          "name": "Direct Link:",
+          "value": "https://buff.ly/5btJ7U0",
+          "inline": true
+        },
+        {
+          "id": 382534973,
+          "name": "Price",
+          "value": "N/A",
+          "inline": true
+        },
+        {
+          "id": 482671872,
+          "name": "Retailer",
+          "value": "Walmart",
+          "inline": true
+        },
+        {
+          "id": 34627835,
+          "name": "Status",
+          "value": "In-Stock",
+          "inline": true
+        },
+        {
+          "id": 426094043,
+          "name": "Order Limit",
+          "value": "N/A",
+          "inline": true
+        },
+        {
+          "id": 68443194,
+          "name": "Category",
+          "value": "[Click Me](https://mavely.app.link/e/H3OIgSyv9Bb)",
+          "inline": true
+        },
+        {
+          "id": 16508234,
+          "name": "Links",
+          "value": "[Cart](https://mavely.app.link/e/5tzEOm837Wb) | [Login](https://mavely.app.link/e/nhcdtya47Wb) | [eBay](https://ebay.us/Y1ukfo) | [Price History](https://ebay.us/Y1ukfo) | [Amazon](https://amzn.to/3WhuvnE) | [TCGPlayer Data](https://partner.tcgplayer.com/o4dOob)",
+          "inline": false
+        }
+      ]
+    }
+  ],
+  "components": [],
+  "actions": {},
+  "flags": 0,
+  "username": "Pokemon Restocks Monitor",
+  "avatar_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+}

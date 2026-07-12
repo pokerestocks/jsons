@@ -1,0 +1,68 @@
+{
+  "monitored_channel_id": 1330981987111932005,
+  "target_channel_id": 1330774729472348191,
+  "keywords": ["charizard", "super", "sam"],
+    "content": "🚨 RESTOCK - Charizard ex Super-Premium Collection <@&1332585041405935636>",
+  "tts": false,
+  "embeds": [
+    {
+      "id": 347893118,
+      "title": "Charizard ex Super-Premium Collection",
+      "url": "https://buff.ly/cI6RZuB",
+      "color": 16711680,
+      "footer": {
+        "text": "Pokemon Restocks Monitor • Sam's Club",
+        "icon_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+      },
+      "author": {
+        "name": "Item Restocked"
+      },
+      "thumbnail": {
+        "url": "https://message.style/cdn/images/422c81074b759ab5dca3698d5cf6860ee7853480ae33bfbd1b7fd1fca2bfbf30.jfif"
+      },
+      "fields": [
+        {
+          "id": 28490098,
+          "name": "Direct Link:",
+          "value": "https://buff.ly/cI6RZuB",
+          "inline": true
+        },
+        {
+          "id": 382534973,
+          "name": "Price",
+          "value": "$49.94",
+          "inline": true
+        },
+        {
+          "id": 482671872,
+          "name": "Retailer",
+          "value": "Sam's Club",
+          "inline": true
+        },
+        {
+          "id": 369552351,
+          "name": "SKU",
+          "value": "990416874",
+          "inline": true
+        },
+        {
+          "id": 34627835,
+          "name": "Status",
+          "value": "In Stock",
+          "inline": true
+        },
+        {
+          "id": 426094043,
+          "name": "Order Limit",
+          "value": "2",
+          "inline": true
+        }
+      ]
+    }
+  ],
+  "components": [],
+  "actions": {},
+  "flags": 0,
+  "avatar_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif",
+  "username": "Pokemon Restocks Monitor"
+}

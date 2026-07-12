@@ -1,0 +1,75 @@
+{
+  "monitored_channel_id": 1330981987111932005,
+  "target_channel_id": 1330768279987552328,
+  "keywords": ["black", "bolt", "booster", "bundle", "macy"],
+   "content": "🚨 RESTOCK - Black Bolt Booster Bundle <@&1332584899193999390>",
+  "tts": false,
+  "embeds": [
+    {
+      "id": 347893118,
+      "title": "Pokémon Scarlet and Violet SV10.5 Black Bolt Booster Bundle Box",
+      "url": "https://mavely.app.link/e/ma76l4s57Wb",
+      "color": 16711680,
+      "footer": {
+        "text": "Restocks Bot v2.0 | Pokemon Restocks Monitor #ad ",
+        "icon_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+      },
+      "author": {
+        "name": "Item Restocked",
+        "icon_url": "https://www.clipartmax.com/png/small/280-2803755_redbox-logo-png-is-your-cookware-set-getting-macys-star-logo.png"
+      },
+      "thumbnail": {
+        "url": "https://slimages.macysassets.com/is/image/MCY/products/9/optimized/33891919_fpx.tif?qlt=85,0&resMode=sharp2&op_usm=1.75,0.3,2,0&wid=600&fmt=webp"
+      },
+      "fields": [
+        {
+          "id": 28490098,
+          "name": "Direct Link:",
+          "value": "https://buff.ly/ZkH10NV",
+          "inline": true
+        },
+        {
+          "id": 382534973,
+          "name": "Price",
+          "value": "$31.99",
+          "inline": true
+        },
+        {
+          "id": 482671872,
+          "name": "Retailer",
+          "value": "Macy's",
+          "inline": true
+        },
+        {
+          "id": 34627835,
+          "name": "Status",
+          "value": "In-Stock",
+          "inline": true
+        },
+        {
+          "id": 68443194,
+          "name": "SKU",
+          "value": "23693032",
+          "inline": true
+        },
+        {
+          "id": 426094043,
+          "name": "Order Limit",
+          "value": "N/A",
+          "inline": true
+        },
+        {
+          "id": 16508234,
+          "name": "Links",
+          "value": "[Cart](https://mavely.app.link/e/lt5aalB57Wb) | [Login](https://mavely.app.link/e/1TMUPmD57Wb) | [eBay](https://ebay.us/Y1ukfo) | [Price History](https://ebay.us/Y1ukfo) | [Amazon](https://amzn.to/4nAkH4i) | [TCGPlayer Data](https://partner.tcgplayer.com/DyxKgd)",
+          "inline": false
+        }
+      ]
+    }
+  ],
+  "components": [],
+  "actions": {},
+  "flags": 0,
+  "username": "Pokemon Restocks Monitor",
+  "avatar_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+}

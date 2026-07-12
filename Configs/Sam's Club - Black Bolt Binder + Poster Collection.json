@@ -1,0 +1,75 @@
+{
+  "monitored_channel_id": 1330981987111932005,
+  "target_channel_id": 1330774729472348191,
+  "keywords": ["black", "bolt", "binder", "sam"],
+    "content": "🚨 RESTOCK - Black Bolt Binder + Poster Collection <@&1332585041405935636>",
+  "tts": false,
+  "embeds": [
+    {
+      "id": 347893118,
+      "title": "SV10.5 BINDER (Black Bolt) + POSTER COLLECTION",
+      "url": "https://buff.ly/6oiF8Ax",
+      "color": 16711680,
+      "footer": {
+        "text": "Restocks Bot v2.0 | Pokemon Restocks Monitor #ad ",
+        "icon_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+      },
+      "author": {
+        "name": "Item Restocked",
+        "icon_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Sams_Club.svg/1200px-Sams_Club.svg.png"
+      },
+      "thumbnail": {
+        "url": "https://message.style/cdn/images/bb801f84323dc5cbf354931986b12e241ac0fd46be27e61f9c8b52da0bf813b9.jfif"
+      },
+      "fields": [
+        {
+          "id": 28490098,
+          "name": "Direct Link:",
+          "value": "https://buff.ly/6oiF8Ax",
+          "inline": true
+        },
+        {
+          "id": 382534973,
+          "name": "Price",
+          "value": "$39.98",
+          "inline": true
+        },
+        {
+          "id": 482671872,
+          "name": "Retailer",
+          "value": "Sam's Club",
+          "inline": true
+        },
+        {
+          "id": 34627835,
+          "name": "Status",
+          "value": "In-Stock",
+          "inline": true
+        },
+        {
+          "id": 426094043,
+          "name": "Order Limit",
+          "value": "N/A",
+          "inline": true
+        },
+        {
+          "id": 68443194,
+          "name": "SKU",
+          "value": "19217155845",
+          "inline": true
+        },
+        {
+          "id": 16508234,
+          "name": "Links",
+          "value": "[Cart](https://mavely.app.link/e/ixsG7cCceXb) | [Login](https://mavely.app.link/e/qqRp54DceXb) | [eBay](https://ebay.us/Y1ukfo) | [Price History](https://ebay.us/Y1ukfo) | [Amazon](https://amzn.to/3WhuvnE) | [TCGPlayer Data](https://partner.tcgplayer.com/o4dOob)",
+          "inline": false
+        }
+      ]
+    }
+  ],
+  "components": [],
+  "actions": {},
+  "flags": 0,
+  "username": "Pokemon Restocks Monitor",
+  "avatar_url": "https://message.style/cdn/images/f0a2f9ec42c59f49890a671b5a16622d5242c02aec8b9d770cfc0e652a3d53c5.jfif"
+}
